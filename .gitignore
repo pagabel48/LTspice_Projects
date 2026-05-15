@@ -1,0 +1,7 @@
+*.raw
+*.RAW
+*.op.raw
+*.op.RAW
+*.log
+*.net
+*.fft
